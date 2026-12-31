@@ -386,7 +386,7 @@ def generate_details_svg() -> str:
         ("5,000+", "CALLS / DAY", "PropNexAI Voice Platform", P["cyan"], 0.90),
         ("96%", "ISL ACCURACY", "ISLens Play Store App", P["emerald"], 0.96),
         ("65%", "FASTER LOAD", "PropNex Web (4.2s → 1.4s)", P["violet"], 0.65),
-        ("8.21", "B.TECH CGPA", "Galgotias • AI & DS (2026)", P["amber"], 0.821),
+        ("8.21", "B.TECH CGPA", "Galgotias • AI &amp; DS (2026)", P["amber"], 0.821),
     ]
     kpi_svg = []
     tile_w = 330

@@ -56,7 +56,7 @@
     <rect x="1080" y="30" width="330" height="3" rx="2" fill="#fbbf24" opacity="0.85"/>
     <text x="1102" y="60" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#fbbf24">B.TECH CGPA</text>
     <text x="1102" y="102" font-family="'Segoe UI', -apple-system, sans-serif" font-size="34" font-weight="800" fill="#f1f5f9">8.21</text>
-    <text x="1102" y="124" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" fill="#94a3b8">Galgotias • AI & DS (2026)</text>
+    <text x="1102" y="124" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" fill="#94a3b8">Galgotias • AI &amp; DS (2026)</text>
     <rect x="1102" y="135" width="286" height="5" rx="2.5" fill="#1e293b"/>
     <rect x="1102" y="135" width="0" height="5" rx="2.5" fill="#fbbf24">
       <animate attributeName="width" from="0" to="234" begin="0.65s" dur="1.1s" fill="freeze"/>
